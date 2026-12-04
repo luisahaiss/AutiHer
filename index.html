@@ -32,8 +32,8 @@
   --panel-paragraph-top: 18px; /* Space above pathway card paragraph */
   --panel-paragraph-bottom: 24px; /* Space below pathway card paragraph */
   --panel-padding: 14px; /* Vertical padding inside pathway cards */
-  --founder-panel-bg: #F0EBF5;
-  --founder-panel-border: #D8CFE5;
+  --founder-panel-bg: #FFFFFF;
+  --founder-panel-border: #E5E1EB;
   --founder-accent: #82799C;
   --subpanel-gap: 24px; /* Gap between general step cards */
   --benefit-gap: 0px; /* Gap between Why AutiHer columns */
@@ -840,6 +840,23 @@ p.small { font-size: 14px; }
 }
 @media (max-width: 400px) {
   .team-card { flex-direction: column; }
+}
+
+
+/* EDIT FOUNDER PANEL COLOURS HERE */
+#team-page .team-card:not(.advisor) {
+  background: var(--founder-panel-bg);
+  border: 1px solid var(--founder-panel-border);
+}
+#team-page .team-card:not(.advisor) .portrait {
+  border: 3px solid var(--founder-accent);
+  background: white;
+}
+#team-page .team-card:not(.advisor) .team-copy .eyebrow {
+  color: var(--founder-accent);
+}
+#team-page .team-card:not(.advisor) .team-copy h3 {
+  color: var(--navy);
 }
 
 </style>
