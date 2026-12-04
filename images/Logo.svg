@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1093.74 361.97">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #6c9c9a;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        stroke-linecap: square;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-3, .cls-4, .cls-5 {
+        stroke-width: 5px;
+      }
+
+      .cls-1, .cls-6 {
+        stroke: #6c9c9a;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        stroke: #82799c;
+      }
+
+      .cls-2, .cls-3, .cls-5, .cls-6, .cls-7 {
+        fill: none;
+      }
+
+      .cls-2, .cls-6 {
+        stroke-width: 14px;
+      }
+
+      .cls-8 {
+        fill: #1b263b;
+      }
+
+      .cls-4 {
+        fill: #82799c;
+      }
+
+      .cls-5, .cls-7 {
+        stroke: #1b263b;
+      }
+
+      .cls-7 {
+        stroke-width: 20px;
+      }
+
+      .cls-9 {
+        font-family: PTSans-Caption, 'PT Sans Caption';
+        font-size: 190.34px;
+      }
+    </style>
+  </defs>
+  <path class="cls-6" d="M82.8,243.49c-19.18,6.05-42.44-4.09-57.24-26.58-17.06-25.87-16.71-58.96,0-76.66"/>
+  <path class="cls-2" d="M262.49,50.68c13.49-12.6,34.5-11.53,52.12,4.16,20.31,18.03,28.84,49.12,20.39,71.73"/>
+  <path class="cls-6" d="M117.63,67.57c-1.57-20.62,13.09-41.83,37.59-51.84,28.2-11.56,59.45-4.02,72.58,16.64"/>
+  <path class="cls-6" d="M44.58,151.88c-12.72-15.98-12.48-42.02,2.06-64.68,16.72-26.12,46.53-38.37,68.77-29.17"/>
+  <path class="cls-2" d="M340.5,123.11c16.92.99,28.28,15.8,27.09,37.71-1.34,25.21-18.96,50.86-40.23,59.68"/>
+  <text class="cls-9" transform="translate(404.12 286.23) scale(.97 1)"><tspan class="cls-1" x="0" y="0">A</tspan><tspan class="cls-8" x="122.77" y="0">uti</tspan><tspan class="cls-4" x="382.77" y="0">H</tspan><tspan class="cls-8" x="522.29" y="0">er</tspan></text>
+  <g>
+    <g>
+      <line class="cls-2" x1="204.89" y1="222.45" x2="256.74" y2="222.45"/>
+      <polygon class="cls-3" points="271.74 227.21 262.26 227.05 264.77 220.11 271.74 227.21"/>
+      <polygon class="cls-3" points="196.89 220.03 199.41 226.97 189.92 227.13 196.89 220.03"/>
+    </g>
+    <line class="cls-2" x1="256.77" y1="222.52" x2="250.19" y2="222.51"/>
+  </g>
+  <g>
+    <line class="cls-7" x1="86.75" y1="348.25" x2="229.56" y2="110.87"/>
+    <line class="cls-7" x1="322.03" y1="283.36" x2="247.19" y2="110.77"/>
+    <rect class="cls-5" x="228.61" y="99.91" width="21.23" height="4.01"/>
+  </g>
+</svg>
