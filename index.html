@@ -800,6 +800,45 @@ p.small { font-size: 14px; }
     object-position: center;
 }
 
+
+/* EDIT TEAM PROFILE LAYOUT HERE */
+:root {
+  --profile-image-size: 180px;
+  --profile-image-gap: 28px;
+  --profile-padding: 24px;
+}
+.team-grid {
+  grid-template-columns: 1fr;
+  max-width: 1000px;
+  margin: 28px auto;
+}
+.team-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--profile-image-gap);
+  padding: var(--profile-padding);
+}
+.team-card .portrait {
+  flex: 0 0 auto;
+  width: var(--profile-image-size);
+  height: var(--profile-image-size);
+  border-radius: 50%;
+  overflow: hidden;
+}
+.team-card .team-copy {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+}
+.team-card .team-copy p { margin-top: 12px; }
+@media (max-width: 650px) {
+  .team-card { gap: 16px; padding: 16px; }
+  .team-card .portrait { width: 85px; height: 85px; }
+}
+@media (max-width: 400px) {
+  .team-card { flex-direction: column; }
+}
+
 </style>
  </head>
  <body>
