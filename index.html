@@ -32,9 +32,6 @@
   --panel-paragraph-top: 18px; /* Space above pathway card paragraph */
   --panel-paragraph-bottom: 24px; /* Space below pathway card paragraph */
   --panel-padding: 14px; /* Vertical padding inside pathway cards */
-  --founder-panel-bg: #FFFFFF;
-  --founder-panel-border: #E5E1EB;
-  --founder-accent: #82799C;
   --subpanel-gap: 24px; /* Gap between general step cards */
   --benefit-gap: 0px; /* Gap between Why AutiHer columns */
   --team-gap: 24px; /* Gap between founder and advisor cards */
@@ -65,11 +62,12 @@ html {
   scroll-behavior:smooth
 }
 body {
-  margin:0;
-  background:var(--cream);
-  color:var(--navy);
-  font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;
-  line-height:var(--paragraph-line-height)
+  margin: 0;
+  background: var(--cream);
+  color: var(--navy);
+  font-family: "Devanagari Sangam MN", sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
 }
 a {
   color:inherit;
@@ -137,7 +135,7 @@ nav {
   filter:brightness(.95)
 }
 .hero {
-  background:radial-gradient(circle at 85% 35%,#d9e9e9,transparent 38%),linear-gradient(120deg,#fff 20%,#f3eff8);
+  background:radial-gradient(circle at 85% 35%,#D6E6E5,transparent 38%),linear-gradient(120deg,#fff 20%,#E0D9EB);
   padding:95px 0 80px
 }
 .hero-inner {
@@ -152,6 +150,9 @@ nav {
   text-transform:uppercase;
   color:#587f7d;
   font-size:12px
+}
+h1, h2, h3, h4, nav, button {
+  font-family: 'Inter', sans-serif;
 }
 h1 {
   font-size:clamp(44px,6vw,76px);
@@ -186,7 +187,7 @@ p {
 .art {
   min-height:360px;
   border-radius:48% 52% 40% 60%;
-  background:linear-gradient(135deg,#d6e9e8,#e7dcf0);
+  background:linear-gradient(135deg,#D6E6E5,#E0D9EB);
   display:grid;
   place-items:center
 }
@@ -209,12 +210,12 @@ section {
 .panel {
   border-radius:24px;
   padding:36px;
-  background:#eaf5f3;
-  border:1px solid #d5e9e6
+  background:#D6E6E5;
+  border:1px solid #D6E6E5
 }
 .panel.purple {
-  background:#f0ebf5;
-  border-color:#e2d9ed
+  background:#E0D9EB;
+  border-color:#E0D9EB
 }
 .panel .icon {
   font-size:33px
@@ -256,7 +257,7 @@ section {
   display:inline-block;
   padding:5px 12px;
   border-radius:30px;
-  background:#e8f2f1;
+  background:#D6E6E5;
   color:#3f7370;
   font-weight:800;
   font-size:12px
@@ -321,7 +322,7 @@ section {
 }
 .team-hero {
   padding:65px 0;
-  background:linear-gradient(120deg,#f3eff8,#eaf5f3)
+  background:linear-gradient(120deg,#E0D9EB,#D6E6E5)
 }
 .team-hero .lead {
   max-width:740px
@@ -346,11 +347,11 @@ section {
   height:210px;
   display:grid;
   place-items:center;
-  background:#e9e4f0;
+  background:#E0D9EB;
   color:#82799C
 }
 .team-card:nth-child(2) .portrait,.advisor .portrait {
-  background:#e2efed;
+  background:#D6E6E5;
   color:#547f7d
 }
 .team-copy {
@@ -503,7 +504,7 @@ nav {
   place-items:center
 }
 .panel.purple .icon {
-  background:#e2d9ed;
+  background:#E0D9EB;
   color:#82799C
 }
 .panel .icon svg {
@@ -669,9 +670,9 @@ dialog::backdrop {
 .jarrow { height:var(--journey-gap); display:grid; place-items:center; color:#82799C; font-size:24px; }
 .jinputs,.jbranches { display:grid; gap:var(--pathway-gap); grid-template-columns:repeat(2,minmax(0,1fr)); }
 .jinputs { grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-top:20px; }
-.jinputs span { background:#eaf5f3; border-radius:12px; padding:12px 5px; font-weight:600; }
-.jbranches .jnode { background:#eaf5f3; }
-.jbranches .jnode:last-child { background:#f0ebf5; }
+.jinputs span { background:#D6E6E5; border-radius:12px; padding:12px 5px; font-weight:600; }
+.jbranches .jnode { background:#D6E6E5; }
+.jbranches .jnode:last-child { background:#E0D9EB; }
 .jend { background:#1B263B; color:white; }
 .jconnector { display:block; width:100%; height:var(--journey-gap); }
 @media(max-width:600px) { .jinputs { grid-template-columns:repeat(2,minmax(0,1fr)); } .jbranches { gap:12px; } .jbranches .jnode { padding:14px 8px; } .jnode h3 { font-size:19px; } .jnode p { font-size:14px; } }
@@ -843,30 +844,37 @@ p.small { font-size: 14px; }
 }
 
 
-/* EDIT FOUNDER PANEL COLOURS HERE */
-#team-page .team-card:not(.advisor) {
-  background: var(--founder-panel-bg);
-  border: 1px solid var(--founder-panel-border);
-}
-#team-page .team-card:not(.advisor) .portrait {
-  border: 3px solid var(--founder-accent);
-  background: white;
-}
-#team-page .team-card:not(.advisor) .team-copy .eyebrow {
-  color: var(--founder-accent);
-}
-#team-page .team-card:not(.advisor) .team-copy h3 {
-  color: var(--navy);
-}
 
+/* EDIT PATHWAY PANEL INNER SPACING: more breathing room around text */
+#pathways .panel {
+  padding: 22px 28px 22px 78px;
+}
+#pathways .panel .panel-question {
+  display: block;
+  margin-top: 8px;
+}
+#pathways .panel ul {
+  margin: 10px 0 16px;
+  padding-left: 20px;
+  font-size: 15px;
+  line-height: 1.45;
+}
+#pathways .panel li + li {
+  margin-top: 5px;
+}
+@media(max-width: 500px) {
+  #pathways .panel {
+    padding: 22px 24px;
+  }
+}
 </style>
  </head>
  <body>
   <header>
    <div class="wrap nav" id="nav">
     <a aria-label="AutiHer home" class="brand" href="#home">
-    <!-- EDIT LOGO HERE: SVG logo in the images folder; adjust filename here if needed. -->
-    <img class="header-logo" src="images/logo.svg" alt="AutiHer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
+    <!-- EDIT LOGO HERE: replace the separate PNG file with your logo. -->
+    <img class="header-logo" src="autiher_logo.png" alt="AutiHer" onerror="this.hidden=true;this.nextElementSibling.hidden=false;">
     <span class="logo-placeholder" hidden>AutiHer</span>
    </a>
     <button aria-expanded="false" aria-label="Toggle menu" class="mobile-menu" onclick="const n=document.getElementById('nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">
@@ -954,14 +962,13 @@ p.small { font-size: 14px; }
         </svg>
        </div>
        <h3>
-        Explore &amp; understand
-       </h3>
-       <strong>
         Non-diagnostic pathway
+       </h3>
+       <strong class="panel-question">
+        You want to explore autism?
        </strong>
        <p>
-        Reflect on your traits, strengths, sensory experiences and social energy.<br class="sentence-break"/>
-        Learn about autistic identity and build a personalised support plan—without needing an official diagnosis.
+        Explore your experiences, strengths, sensory needs and social energy. Learn about autistic identity and discover strategies that may help you thrive—no diagnosis needed.
        </p>
        <a href="#how">
         See how self-discovery works →
@@ -979,18 +986,17 @@ p.small { font-size: 14px; }
         </svg>
        </div>
        <h3>
-        Assessment &amp; clarity
-       </h3>
-       <strong>
         Diagnostic pathway
+       </h3>
+       <strong class="panel-question">
+        You are seeking an official diagnosis?
        </strong>
-       <p>
-        You are seeking an official diagnosis?<br class="sentence-break"/>
-        AutiHer is here to help.<br class="sentence-break"/>
-        We collaborate with trusted, accredited clinical partners with experience in recognising and diagnosing autism in girls and young women.<br class="sentence-break"/>
-        If you choose to pursue a diagnosis, we will directly referr you to a clinical partner.<br class="sentence-break"/>
-        With your consent, information from your self-assessment will inform the clinical assessment, so you do not have to navigate separate services or start from scratch.
-       </p>
+       <ul>
+        <li>Complete the guided AutiHer self-assessment.</li>
+        <li>Choose to be referred to a trusted clinical partner.</li>
+        <li>With your consent, share relevant self-assessment information.</li>
+        <li>Attend a clinical assessment; the clinician makes the diagnostic decision.</li>
+       </ul>
        <a href="#how">
         See how the diagnostic pathway works →
        </a>
